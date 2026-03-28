@@ -1,5 +1,10 @@
 # Swipe Model Roulette
 
+> [!IMPORTANT]
+> **Mirror/Backup Repository:** The original author (**notstat**) and their repository have gone offline. 
+> This is a local backup re-uploaded to ensure the extension remains available for the SillyTavern community. 
+> All credits go to the original creator.
+
 Ever swipe in a roleplay and noticed the swipe was 90% similar to the last one? Or maybe you want more swipe variety? This extension helps with that.
 
 ![First swipe example](images/example1.png)
@@ -25,7 +30,7 @@ This extension will not randomly switch the model with regular messages, it will
 
 1. Paste this link in SillyTavern's extension installer:
    ```
-   https://github.com/notstat/SwipeModelRoulette
+   https://github.com/Nidelon/SwipeModelRoulette
    ```
 
 2. Add at least one connection profile in SillyTavern to use this extension
